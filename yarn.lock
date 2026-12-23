@@ -447,276 +447,276 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-android-arm-eabi@npm:0.83.0":
-  version: 0.83.0
-  resolution: "@oxfmt/binding-android-arm-eabi@npm:0.83.0"
+"@oxfmt/binding-android-arm-eabi@npm:0.84.0":
+  version: 0.84.0
+  resolution: "@oxfmt/binding-android-arm-eabi@npm:0.84.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40oxfmt%2Fbinding-android-arm-eabi%2F-%2Fbinding-android-arm-eabi-0.84.0.tgz"
   conditions: os=android & cpu=arm
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-android-arm64@npm:0.83.0":
-  version: 0.83.0
-  resolution: "@oxfmt/binding-android-arm64@npm:0.83.0"
+"@oxfmt/binding-android-arm64@npm:0.84.0":
+  version: 0.84.0
+  resolution: "@oxfmt/binding-android-arm64@npm:0.84.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40oxfmt%2Fbinding-android-arm64%2F-%2Fbinding-android-arm64-0.84.0.tgz"
   conditions: os=android & cpu=arm64
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-darwin-arm64@npm:0.83.0":
-  version: 0.83.0
-  resolution: "@oxfmt/binding-darwin-arm64@npm:0.83.0"
+"@oxfmt/binding-darwin-arm64@npm:0.84.0":
+  version: 0.84.0
+  resolution: "@oxfmt/binding-darwin-arm64@npm:0.84.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40oxfmt%2Fbinding-darwin-arm64%2F-%2Fbinding-darwin-arm64-0.84.0.tgz"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-darwin-x64@npm:0.83.0":
-  version: 0.83.0
-  resolution: "@oxfmt/binding-darwin-x64@npm:0.83.0"
+"@oxfmt/binding-darwin-x64@npm:0.84.0":
+  version: 0.84.0
+  resolution: "@oxfmt/binding-darwin-x64@npm:0.84.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40oxfmt%2Fbinding-darwin-x64%2F-%2Fbinding-darwin-x64-0.84.0.tgz"
   conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-freebsd-x64@npm:0.83.0":
-  version: 0.83.0
-  resolution: "@oxfmt/binding-freebsd-x64@npm:0.83.0"
+"@oxfmt/binding-freebsd-x64@npm:0.84.0":
+  version: 0.84.0
+  resolution: "@oxfmt/binding-freebsd-x64@npm:0.84.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40oxfmt%2Fbinding-freebsd-x64%2F-%2Fbinding-freebsd-x64-0.84.0.tgz"
   conditions: os=freebsd & cpu=x64
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-linux-arm-gnueabihf@npm:0.83.0":
-  version: 0.83.0
-  resolution: "@oxfmt/binding-linux-arm-gnueabihf@npm:0.83.0"
+"@oxfmt/binding-linux-arm-gnueabihf@npm:0.84.0":
+  version: 0.84.0
+  resolution: "@oxfmt/binding-linux-arm-gnueabihf@npm:0.84.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40oxfmt%2Fbinding-linux-arm-gnueabihf%2F-%2Fbinding-linux-arm-gnueabihf-0.84.0.tgz"
   conditions: os=linux & cpu=arm
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-linux-arm-musleabihf@npm:0.83.0":
-  version: 0.83.0
-  resolution: "@oxfmt/binding-linux-arm-musleabihf@npm:0.83.0"
+"@oxfmt/binding-linux-arm-musleabihf@npm:0.84.0":
+  version: 0.84.0
+  resolution: "@oxfmt/binding-linux-arm-musleabihf@npm:0.84.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40oxfmt%2Fbinding-linux-arm-musleabihf%2F-%2Fbinding-linux-arm-musleabihf-0.84.0.tgz"
   conditions: os=linux & cpu=arm
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-linux-arm64-gnu@npm:0.83.0":
-  version: 0.83.0
-  resolution: "@oxfmt/binding-linux-arm64-gnu@npm:0.83.0"
+"@oxfmt/binding-linux-arm64-gnu@npm:0.84.0":
+  version: 0.84.0
+  resolution: "@oxfmt/binding-linux-arm64-gnu@npm:0.84.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40oxfmt%2Fbinding-linux-arm64-gnu%2F-%2Fbinding-linux-arm64-gnu-0.84.0.tgz"
   conditions: os=linux & cpu=arm64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-linux-arm64-musl@npm:0.83.0":
-  version: 0.83.0
-  resolution: "@oxfmt/binding-linux-arm64-musl@npm:0.83.0"
+"@oxfmt/binding-linux-arm64-musl@npm:0.84.0":
+  version: 0.84.0
+  resolution: "@oxfmt/binding-linux-arm64-musl@npm:0.84.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40oxfmt%2Fbinding-linux-arm64-musl%2F-%2Fbinding-linux-arm64-musl-0.84.0.tgz"
   conditions: os=linux & cpu=arm64 & libc=musl
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-linux-ppc64-gnu@npm:0.83.0":
-  version: 0.83.0
-  resolution: "@oxfmt/binding-linux-ppc64-gnu@npm:0.83.0"
+"@oxfmt/binding-linux-ppc64-gnu@npm:0.84.0":
+  version: 0.84.0
+  resolution: "@oxfmt/binding-linux-ppc64-gnu@npm:0.84.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40oxfmt%2Fbinding-linux-ppc64-gnu%2F-%2Fbinding-linux-ppc64-gnu-0.84.0.tgz"
   conditions: os=linux & cpu=ppc64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-linux-riscv64-gnu@npm:0.83.0":
-  version: 0.83.0
-  resolution: "@oxfmt/binding-linux-riscv64-gnu@npm:0.83.0"
+"@oxfmt/binding-linux-riscv64-gnu@npm:0.84.0":
+  version: 0.84.0
+  resolution: "@oxfmt/binding-linux-riscv64-gnu@npm:0.84.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40oxfmt%2Fbinding-linux-riscv64-gnu%2F-%2Fbinding-linux-riscv64-gnu-0.84.0.tgz"
   conditions: os=linux & cpu=riscv64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-linux-riscv64-musl@npm:0.83.0":
-  version: 0.83.0
-  resolution: "@oxfmt/binding-linux-riscv64-musl@npm:0.83.0"
+"@oxfmt/binding-linux-riscv64-musl@npm:0.84.0":
+  version: 0.84.0
+  resolution: "@oxfmt/binding-linux-riscv64-musl@npm:0.84.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40oxfmt%2Fbinding-linux-riscv64-musl%2F-%2Fbinding-linux-riscv64-musl-0.84.0.tgz"
   conditions: os=linux & cpu=riscv64 & libc=musl
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-linux-s390x-gnu@npm:0.83.0":
-  version: 0.83.0
-  resolution: "@oxfmt/binding-linux-s390x-gnu@npm:0.83.0"
+"@oxfmt/binding-linux-s390x-gnu@npm:0.84.0":
+  version: 0.84.0
+  resolution: "@oxfmt/binding-linux-s390x-gnu@npm:0.84.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40oxfmt%2Fbinding-linux-s390x-gnu%2F-%2Fbinding-linux-s390x-gnu-0.84.0.tgz"
   conditions: os=linux & cpu=s390x & libc=glibc
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-linux-x64-gnu@npm:0.83.0":
-  version: 0.83.0
-  resolution: "@oxfmt/binding-linux-x64-gnu@npm:0.83.0"
+"@oxfmt/binding-linux-x64-gnu@npm:0.84.0":
+  version: 0.84.0
+  resolution: "@oxfmt/binding-linux-x64-gnu@npm:0.84.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40oxfmt%2Fbinding-linux-x64-gnu%2F-%2Fbinding-linux-x64-gnu-0.84.0.tgz"
   conditions: os=linux & cpu=x64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-linux-x64-musl@npm:0.83.0":
-  version: 0.83.0
-  resolution: "@oxfmt/binding-linux-x64-musl@npm:0.83.0"
+"@oxfmt/binding-linux-x64-musl@npm:0.84.0":
+  version: 0.84.0
+  resolution: "@oxfmt/binding-linux-x64-musl@npm:0.84.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40oxfmt%2Fbinding-linux-x64-musl%2F-%2Fbinding-linux-x64-musl-0.84.0.tgz"
   conditions: os=linux & cpu=x64 & libc=musl
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-openharmony-arm64@npm:0.83.0":
-  version: 0.83.0
-  resolution: "@oxfmt/binding-openharmony-arm64@npm:0.83.0"
+"@oxfmt/binding-openharmony-arm64@npm:0.84.0":
+  version: 0.84.0
+  resolution: "@oxfmt/binding-openharmony-arm64@npm:0.84.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40oxfmt%2Fbinding-openharmony-arm64%2F-%2Fbinding-openharmony-arm64-0.84.0.tgz"
   conditions: os=openharmony & cpu=arm64
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-win32-arm64-msvc@npm:0.83.0":
-  version: 0.83.0
-  resolution: "@oxfmt/binding-win32-arm64-msvc@npm:0.83.0"
+"@oxfmt/binding-win32-arm64-msvc@npm:0.84.0":
+  version: 0.84.0
+  resolution: "@oxfmt/binding-win32-arm64-msvc@npm:0.84.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40oxfmt%2Fbinding-win32-arm64-msvc%2F-%2Fbinding-win32-arm64-msvc-0.84.0.tgz"
   conditions: os=win32 & cpu=arm64
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-win32-ia32-msvc@npm:0.83.0":
-  version: 0.83.0
-  resolution: "@oxfmt/binding-win32-ia32-msvc@npm:0.83.0"
+"@oxfmt/binding-win32-ia32-msvc@npm:0.84.0":
+  version: 0.84.0
+  resolution: "@oxfmt/binding-win32-ia32-msvc@npm:0.84.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40oxfmt%2Fbinding-win32-ia32-msvc%2F-%2Fbinding-win32-ia32-msvc-0.84.0.tgz"
   conditions: os=win32 & cpu=ia32
   languageName: node
   linkType: hard
 
-"@oxfmt/binding-win32-x64-msvc@npm:0.83.0":
-  version: 0.83.0
-  resolution: "@oxfmt/binding-win32-x64-msvc@npm:0.83.0"
+"@oxfmt/binding-win32-x64-msvc@npm:0.84.0":
+  version: 0.84.0
+  resolution: "@oxfmt/binding-win32-x64-msvc@npm:0.84.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40oxfmt%2Fbinding-win32-x64-msvc%2F-%2Fbinding-win32-x64-msvc-0.84.0.tgz"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
 
-"@oxlint/binding-android-arm-eabi@npm:1.98.0":
-  version: 1.98.0
-  resolution: "@oxlint/binding-android-arm-eabi@npm:1.98.0"
+"@oxlint/binding-android-arm-eabi@npm:1.99.0":
+  version: 1.99.0
+  resolution: "@oxlint/binding-android-arm-eabi@npm:1.99.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40oxlint%2Fbinding-android-arm-eabi%2F-%2Fbinding-android-arm-eabi-1.99.0.tgz"
   conditions: os=android & cpu=arm
   languageName: node
   linkType: hard
 
-"@oxlint/binding-android-arm64@npm:1.98.0":
-  version: 1.98.0
-  resolution: "@oxlint/binding-android-arm64@npm:1.98.0"
+"@oxlint/binding-android-arm64@npm:1.99.0":
+  version: 1.99.0
+  resolution: "@oxlint/binding-android-arm64@npm:1.99.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40oxlint%2Fbinding-android-arm64%2F-%2Fbinding-android-arm64-1.99.0.tgz"
   conditions: os=android & cpu=arm64
   languageName: node
   linkType: hard
 
-"@oxlint/binding-darwin-arm64@npm:1.98.0":
-  version: 1.98.0
-  resolution: "@oxlint/binding-darwin-arm64@npm:1.98.0"
+"@oxlint/binding-darwin-arm64@npm:1.99.0":
+  version: 1.99.0
+  resolution: "@oxlint/binding-darwin-arm64@npm:1.99.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40oxlint%2Fbinding-darwin-arm64%2F-%2Fbinding-darwin-arm64-1.99.0.tgz"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
 
-"@oxlint/binding-darwin-x64@npm:1.98.0":
-  version: 1.98.0
-  resolution: "@oxlint/binding-darwin-x64@npm:1.98.0"
+"@oxlint/binding-darwin-x64@npm:1.99.0":
+  version: 1.99.0
+  resolution: "@oxlint/binding-darwin-x64@npm:1.99.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40oxlint%2Fbinding-darwin-x64%2F-%2Fbinding-darwin-x64-1.99.0.tgz"
   conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
 
-"@oxlint/binding-freebsd-x64@npm:1.98.0":
-  version: 1.98.0
-  resolution: "@oxlint/binding-freebsd-x64@npm:1.98.0"
+"@oxlint/binding-freebsd-x64@npm:1.99.0":
+  version: 1.99.0
+  resolution: "@oxlint/binding-freebsd-x64@npm:1.99.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40oxlint%2Fbinding-freebsd-x64%2F-%2Fbinding-freebsd-x64-1.99.0.tgz"
   conditions: os=freebsd & cpu=x64
   languageName: node
   linkType: hard
 
-"@oxlint/binding-linux-arm-gnueabihf@npm:1.98.0":
-  version: 1.98.0
-  resolution: "@oxlint/binding-linux-arm-gnueabihf@npm:1.98.0"
+"@oxlint/binding-linux-arm-gnueabihf@npm:1.99.0":
+  version: 1.99.0
+  resolution: "@oxlint/binding-linux-arm-gnueabihf@npm:1.99.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40oxlint%2Fbinding-linux-arm-gnueabihf%2F-%2Fbinding-linux-arm-gnueabihf-1.99.0.tgz"
   conditions: os=linux & cpu=arm
   languageName: node
   linkType: hard
 
-"@oxlint/binding-linux-arm-musleabihf@npm:1.98.0":
-  version: 1.98.0
-  resolution: "@oxlint/binding-linux-arm-musleabihf@npm:1.98.0"
+"@oxlint/binding-linux-arm-musleabihf@npm:1.99.0":
+  version: 1.99.0
+  resolution: "@oxlint/binding-linux-arm-musleabihf@npm:1.99.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40oxlint%2Fbinding-linux-arm-musleabihf%2F-%2Fbinding-linux-arm-musleabihf-1.99.0.tgz"
   conditions: os=linux & cpu=arm
   languageName: node
   linkType: hard
 
-"@oxlint/binding-linux-arm64-gnu@npm:1.98.0":
-  version: 1.98.0
-  resolution: "@oxlint/binding-linux-arm64-gnu@npm:1.98.0"
+"@oxlint/binding-linux-arm64-gnu@npm:1.99.0":
+  version: 1.99.0
+  resolution: "@oxlint/binding-linux-arm64-gnu@npm:1.99.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40oxlint%2Fbinding-linux-arm64-gnu%2F-%2Fbinding-linux-arm64-gnu-1.99.0.tgz"
   conditions: os=linux & cpu=arm64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@oxlint/binding-linux-arm64-musl@npm:1.98.0":
-  version: 1.98.0
-  resolution: "@oxlint/binding-linux-arm64-musl@npm:1.98.0"
+"@oxlint/binding-linux-arm64-musl@npm:1.99.0":
+  version: 1.99.0
+  resolution: "@oxlint/binding-linux-arm64-musl@npm:1.99.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40oxlint%2Fbinding-linux-arm64-musl%2F-%2Fbinding-linux-arm64-musl-1.99.0.tgz"
   conditions: os=linux & cpu=arm64 & libc=musl
   languageName: node
   linkType: hard
 
-"@oxlint/binding-linux-ppc64-gnu@npm:1.98.0":
-  version: 1.98.0
-  resolution: "@oxlint/binding-linux-ppc64-gnu@npm:1.98.0"
+"@oxlint/binding-linux-ppc64-gnu@npm:1.99.0":
+  version: 1.99.0
+  resolution: "@oxlint/binding-linux-ppc64-gnu@npm:1.99.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40oxlint%2Fbinding-linux-ppc64-gnu%2F-%2Fbinding-linux-ppc64-gnu-1.99.0.tgz"
   conditions: os=linux & cpu=ppc64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@oxlint/binding-linux-riscv64-gnu@npm:1.98.0":
-  version: 1.98.0
-  resolution: "@oxlint/binding-linux-riscv64-gnu@npm:1.98.0"
+"@oxlint/binding-linux-riscv64-gnu@npm:1.99.0":
+  version: 1.99.0
+  resolution: "@oxlint/binding-linux-riscv64-gnu@npm:1.99.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40oxlint%2Fbinding-linux-riscv64-gnu%2F-%2Fbinding-linux-riscv64-gnu-1.99.0.tgz"
   conditions: os=linux & cpu=riscv64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@oxlint/binding-linux-riscv64-musl@npm:1.98.0":
-  version: 1.98.0
-  resolution: "@oxlint/binding-linux-riscv64-musl@npm:1.98.0"
+"@oxlint/binding-linux-riscv64-musl@npm:1.99.0":
+  version: 1.99.0
+  resolution: "@oxlint/binding-linux-riscv64-musl@npm:1.99.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40oxlint%2Fbinding-linux-riscv64-musl%2F-%2Fbinding-linux-riscv64-musl-1.99.0.tgz"
   conditions: os=linux & cpu=riscv64 & libc=musl
   languageName: node
   linkType: hard
 
-"@oxlint/binding-linux-s390x-gnu@npm:1.98.0":
-  version: 1.98.0
-  resolution: "@oxlint/binding-linux-s390x-gnu@npm:1.98.0"
+"@oxlint/binding-linux-s390x-gnu@npm:1.99.0":
+  version: 1.99.0
+  resolution: "@oxlint/binding-linux-s390x-gnu@npm:1.99.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40oxlint%2Fbinding-linux-s390x-gnu%2F-%2Fbinding-linux-s390x-gnu-1.99.0.tgz"
   conditions: os=linux & cpu=s390x & libc=glibc
   languageName: node
   linkType: hard
 
-"@oxlint/binding-linux-x64-gnu@npm:1.98.0":
-  version: 1.98.0
-  resolution: "@oxlint/binding-linux-x64-gnu@npm:1.98.0"
+"@oxlint/binding-linux-x64-gnu@npm:1.99.0":
+  version: 1.99.0
+  resolution: "@oxlint/binding-linux-x64-gnu@npm:1.99.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40oxlint%2Fbinding-linux-x64-gnu%2F-%2Fbinding-linux-x64-gnu-1.99.0.tgz"
   conditions: os=linux & cpu=x64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@oxlint/binding-linux-x64-musl@npm:1.98.0":
-  version: 1.98.0
-  resolution: "@oxlint/binding-linux-x64-musl@npm:1.98.0"
+"@oxlint/binding-linux-x64-musl@npm:1.99.0":
+  version: 1.99.0
+  resolution: "@oxlint/binding-linux-x64-musl@npm:1.99.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40oxlint%2Fbinding-linux-x64-musl%2F-%2Fbinding-linux-x64-musl-1.99.0.tgz"
   conditions: os=linux & cpu=x64 & libc=musl
   languageName: node
   linkType: hard
 
-"@oxlint/binding-openharmony-arm64@npm:1.98.0":
-  version: 1.98.0
-  resolution: "@oxlint/binding-openharmony-arm64@npm:1.98.0"
+"@oxlint/binding-openharmony-arm64@npm:1.99.0":
+  version: 1.99.0
+  resolution: "@oxlint/binding-openharmony-arm64@npm:1.99.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40oxlint%2Fbinding-openharmony-arm64%2F-%2Fbinding-openharmony-arm64-1.99.0.tgz"
   conditions: os=openharmony & cpu=arm64
   languageName: node
   linkType: hard
 
-"@oxlint/binding-win32-arm64-msvc@npm:1.98.0":
-  version: 1.98.0
-  resolution: "@oxlint/binding-win32-arm64-msvc@npm:1.98.0"
+"@oxlint/binding-win32-arm64-msvc@npm:1.99.0":
+  version: 1.99.0
+  resolution: "@oxlint/binding-win32-arm64-msvc@npm:1.99.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40oxlint%2Fbinding-win32-arm64-msvc%2F-%2Fbinding-win32-arm64-msvc-1.99.0.tgz"
   conditions: os=win32 & cpu=arm64
   languageName: node
   linkType: hard
 
-"@oxlint/binding-win32-ia32-msvc@npm:1.98.0":
-  version: 1.98.0
-  resolution: "@oxlint/binding-win32-ia32-msvc@npm:1.98.0"
+"@oxlint/binding-win32-ia32-msvc@npm:1.99.0":
+  version: 1.99.0
+  resolution: "@oxlint/binding-win32-ia32-msvc@npm:1.99.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40oxlint%2Fbinding-win32-ia32-msvc%2F-%2Fbinding-win32-ia32-msvc-1.99.0.tgz"
   conditions: os=win32 & cpu=ia32
   languageName: node
   linkType: hard
 
-"@oxlint/binding-win32-x64-msvc@npm:1.98.0":
-  version: 1.98.0
-  resolution: "@oxlint/binding-win32-x64-msvc@npm:1.98.0"
+"@oxlint/binding-win32-x64-msvc@npm:1.99.0":
+  version: 1.99.0
+  resolution: "@oxlint/binding-win32-x64-msvc@npm:1.99.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40oxlint%2Fbinding-win32-x64-msvc%2F-%2Fbinding-win32-x64-msvc-1.99.0.tgz"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
 
-"@oxlint/plugins@npm:=1.98.0":
-  version: 1.98.0
-  resolution: "@oxlint/plugins@npm:1.98.0"
-  checksum: 10/9c96f1e8f23dc955e97494d4071f13f7d1348994eed4704ddceb15f35a85d22383427a177fba77ff57162d1cb0fad8751bdef1f4a5f67c1b18bf05f92918564f
+"@oxlint/plugins@npm:=1.99.0":
+  version: 1.99.0
+  resolution: "@oxlint/plugins@npm:1.99.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40oxlint%2Fplugins%2F-%2Fplugins-1.99.0.tgz"
+  checksum: 10/6a612df083f896ea11dc1132c99047fb9732ec33d44a2301affd13d7518545b1d5b802eae9e6a546f633988a3c7723d2870300c2327c56ef09cc8c9a890f80a7
   languageName: node
   linkType: hard
 
@@ -817,58 +817,58 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@tsrs/darwin-arm64@npm:7.1.0-rc.5":
-  version: 7.1.0-rc.5
-  resolution: "@tsrs/darwin-arm64@npm:7.1.0-rc.5"
+"@tsrs/darwin-arm64@npm:7.1.0":
+  version: 7.1.0
+  resolution: "@tsrs/darwin-arm64@npm:7.1.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40tsrs%2Fdarwin-arm64%2F-%2Fdarwin-arm64-7.1.0.tgz"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
 
-"@tsrs/darwin-x64@npm:7.1.0-rc.5":
-  version: 7.1.0-rc.5
-  resolution: "@tsrs/darwin-x64@npm:7.1.0-rc.5"
+"@tsrs/darwin-x64@npm:7.1.0":
+  version: 7.1.0
+  resolution: "@tsrs/darwin-x64@npm:7.1.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40tsrs%2Fdarwin-x64%2F-%2Fdarwin-x64-7.1.0.tgz"
   conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
 
-"@tsrs/linux-arm64-gnu@npm:7.1.0-rc.5":
-  version: 7.1.0-rc.5
-  resolution: "@tsrs/linux-arm64-gnu@npm:7.1.0-rc.5"
+"@tsrs/linux-arm64-gnu@npm:7.1.0":
+  version: 7.1.0
+  resolution: "@tsrs/linux-arm64-gnu@npm:7.1.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40tsrs%2Flinux-arm64-gnu%2F-%2Flinux-arm64-gnu-7.1.0.tgz"
   conditions: os=linux & cpu=arm64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@tsrs/linux-arm64-musl@npm:7.1.0-rc.5":
-  version: 7.1.0-rc.5
-  resolution: "@tsrs/linux-arm64-musl@npm:7.1.0-rc.5"
+"@tsrs/linux-arm64-musl@npm:7.1.0":
+  version: 7.1.0
+  resolution: "@tsrs/linux-arm64-musl@npm:7.1.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40tsrs%2Flinux-arm64-musl%2F-%2Flinux-arm64-musl-7.1.0.tgz"
   conditions: os=linux & cpu=arm64 & libc=musl
   languageName: node
   linkType: hard
 
-"@tsrs/linux-x64-gnu@npm:7.1.0-rc.5":
-  version: 7.1.0-rc.5
-  resolution: "@tsrs/linux-x64-gnu@npm:7.1.0-rc.5"
+"@tsrs/linux-x64-gnu@npm:7.1.0":
+  version: 7.1.0
+  resolution: "@tsrs/linux-x64-gnu@npm:7.1.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40tsrs%2Flinux-x64-gnu%2F-%2Flinux-x64-gnu-7.1.0.tgz"
   conditions: os=linux & cpu=x64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@tsrs/linux-x64-musl@npm:7.1.0-rc.5":
-  version: 7.1.0-rc.5
-  resolution: "@tsrs/linux-x64-musl@npm:7.1.0-rc.5"
+"@tsrs/linux-x64-musl@npm:7.1.0":
+  version: 7.1.0
+  resolution: "@tsrs/linux-x64-musl@npm:7.1.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40tsrs%2Flinux-x64-musl%2F-%2Flinux-x64-musl-7.1.0.tgz"
   conditions: os=linux & cpu=x64 & libc=musl
   languageName: node
   linkType: hard
 
-"@tsrs/win32-arm64@npm:7.1.0-rc.5":
-  version: 7.1.0-rc.5
-  resolution: "@tsrs/win32-arm64@npm:7.1.0-rc.5"
+"@tsrs/win32-arm64@npm:7.1.0":
+  version: 7.1.0
+  resolution: "@tsrs/win32-arm64@npm:7.1.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40tsrs%2Fwin32-arm64%2F-%2Fwin32-arm64-7.1.0.tgz"
   conditions: os=win32 & cpu=arm64
   languageName: node
   linkType: hard
 
-"@tsrs/win32-x64@npm:7.1.0-rc.5":
-  version: 7.1.0-rc.5
-  resolution: "@tsrs/win32-x64@npm:7.1.0-rc.5"
+"@tsrs/win32-x64@npm:7.1.0":
+  version: 7.1.0
+  resolution: "@tsrs/win32-x64@npm:7.1.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40tsrs%2Fwin32-x64%2F-%2Fwin32-x64-7.1.0.tgz"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
@@ -1094,58 +1094,58 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@voidzero-dev/vite-plus-darwin-arm64@npm:1.11.1":
-  version: 1.11.1
-  resolution: "@voidzero-dev/vite-plus-darwin-arm64@npm:1.11.1"
+"@voidzero-dev/vite-plus-darwin-arm64@npm:0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc":
+  version: 0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc
+  resolution: "@voidzero-dev/vite-plus-darwin-arm64@npm:0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc::__archiveUrl=https%3A%2F%2Fregistry-bridge.viteplus.dev%2Ftarballs%2F%40voidzero-dev%2Fvite-plus-darwin-arm64%2F0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc%2F4950b11ee977c29bc47c97636a3d4ed35673796f.tgz"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
 
-"@voidzero-dev/vite-plus-darwin-x64@npm:1.11.1":
-  version: 1.11.1
-  resolution: "@voidzero-dev/vite-plus-darwin-x64@npm:1.11.1"
+"@voidzero-dev/vite-plus-darwin-x64@npm:0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc":
+  version: 0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc
+  resolution: "@voidzero-dev/vite-plus-darwin-x64@npm:0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc::__archiveUrl=https%3A%2F%2Fregistry-bridge.viteplus.dev%2Ftarballs%2F%40voidzero-dev%2Fvite-plus-darwin-x64%2F0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc%2Fd8d1bfe16480b04bddb856069a5f46fd746f57b0.tgz"
   conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
 
-"@voidzero-dev/vite-plus-linux-arm64-gnu@npm:1.11.1":
-  version: 1.11.1
-  resolution: "@voidzero-dev/vite-plus-linux-arm64-gnu@npm:1.11.1"
+"@voidzero-dev/vite-plus-linux-arm64-gnu@npm:0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc":
+  version: 0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc
+  resolution: "@voidzero-dev/vite-plus-linux-arm64-gnu@npm:0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc::__archiveUrl=https%3A%2F%2Fregistry-bridge.viteplus.dev%2Ftarballs%2F%40voidzero-dev%2Fvite-plus-linux-arm64-gnu%2F0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc%2Fedd05d2d4aacb210a90b2264823087e2a8ad8f37.tgz"
   conditions: os=linux & cpu=arm64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@voidzero-dev/vite-plus-linux-arm64-musl@npm:1.11.1":
-  version: 1.11.1
-  resolution: "@voidzero-dev/vite-plus-linux-arm64-musl@npm:1.11.1"
+"@voidzero-dev/vite-plus-linux-arm64-musl@npm:0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc":
+  version: 0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc
+  resolution: "@voidzero-dev/vite-plus-linux-arm64-musl@npm:0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc::__archiveUrl=https%3A%2F%2Fregistry-bridge.viteplus.dev%2Ftarballs%2F%40voidzero-dev%2Fvite-plus-linux-arm64-musl%2F0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc%2Fd675358630d558569bb679a8d85a52ad69b61081.tgz"
   conditions: os=linux & cpu=arm64 & libc=musl
   languageName: node
   linkType: hard
 
-"@voidzero-dev/vite-plus-linux-x64-gnu@npm:1.11.1":
-  version: 1.11.1
-  resolution: "@voidzero-dev/vite-plus-linux-x64-gnu@npm:1.11.1"
+"@voidzero-dev/vite-plus-linux-x64-gnu@npm:0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc":
+  version: 0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc
+  resolution: "@voidzero-dev/vite-plus-linux-x64-gnu@npm:0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc::__archiveUrl=https%3A%2F%2Fregistry-bridge.viteplus.dev%2Ftarballs%2F%40voidzero-dev%2Fvite-plus-linux-x64-gnu%2F0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc%2F972f54d365e1139ad5ba214246c22d7d807ddd33.tgz"
   conditions: os=linux & cpu=x64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@voidzero-dev/vite-plus-linux-x64-musl@npm:1.11.1":
-  version: 1.11.1
-  resolution: "@voidzero-dev/vite-plus-linux-x64-musl@npm:1.11.1"
+"@voidzero-dev/vite-plus-linux-x64-musl@npm:0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc":
+  version: 0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc
+  resolution: "@voidzero-dev/vite-plus-linux-x64-musl@npm:0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc::__archiveUrl=https%3A%2F%2Fregistry-bridge.viteplus.dev%2Ftarballs%2F%40voidzero-dev%2Fvite-plus-linux-x64-musl%2F0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc%2F452820eb91579e453b7dfe9f4f3c69b4812e1964.tgz"
   conditions: os=linux & cpu=x64 & libc=musl
   languageName: node
   linkType: hard
 
-"@voidzero-dev/vite-plus-win32-arm64-msvc@npm:1.11.1":
-  version: 1.11.1
-  resolution: "@voidzero-dev/vite-plus-win32-arm64-msvc@npm:1.11.1"
+"@voidzero-dev/vite-plus-win32-arm64-msvc@npm:0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc":
+  version: 0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc
+  resolution: "@voidzero-dev/vite-plus-win32-arm64-msvc@npm:0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc::__archiveUrl=https%3A%2F%2Fregistry-bridge.viteplus.dev%2Ftarballs%2F%40voidzero-dev%2Fvite-plus-win32-arm64-msvc%2F0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc%2F154f5110014267a801be217c57787ed3b921aae4.tgz"
   conditions: os=win32 & cpu=arm64
   languageName: node
   linkType: hard
 
-"@voidzero-dev/vite-plus-win32-x64-msvc@npm:1.11.1":
-  version: 1.11.1
-  resolution: "@voidzero-dev/vite-plus-win32-x64-msvc@npm:1.11.1"
+"@voidzero-dev/vite-plus-win32-x64-msvc@npm:0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc":
+  version: 0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc
+  resolution: "@voidzero-dev/vite-plus-win32-x64-msvc@npm:0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc::__archiveUrl=https%3A%2F%2Fregistry-bridge.viteplus.dev%2Ftarballs%2F%40voidzero-dev%2Fvite-plus-win32-x64-msvc%2F0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc%2F4cbe68a1a98ac6d6403965613eb0272a5ec3eeb6.tgz"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
@@ -1285,44 +1285,44 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@yuku-toolchain/darwin-arm64@npm:0.30.1":
-  version: 0.30.1
-  resolution: "@yuku-toolchain/darwin-arm64@npm:0.30.1"
+"@yuku-toolchain/darwin-arm64@npm:0.30.2":
+  version: 0.30.2
+  resolution: "@yuku-toolchain/darwin-arm64@npm:0.30.2::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40yuku-toolchain%2Fdarwin-arm64%2F-%2Fdarwin-arm64-0.30.2.tgz"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
 
-"@yuku-toolchain/darwin-x64@npm:0.30.1":
-  version: 0.30.1
-  resolution: "@yuku-toolchain/darwin-x64@npm:0.30.1"
+"@yuku-toolchain/darwin-x64@npm:0.30.2":
+  version: 0.30.2
+  resolution: "@yuku-toolchain/darwin-x64@npm:0.30.2::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40yuku-toolchain%2Fdarwin-x64%2F-%2Fdarwin-x64-0.30.2.tgz"
   conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
 
-"@yuku-toolchain/linux-arm64@npm:0.30.1":
-  version: 0.30.1
-  resolution: "@yuku-toolchain/linux-arm64@npm:0.30.1"
+"@yuku-toolchain/linux-arm64@npm:0.30.2":
+  version: 0.30.2
+  resolution: "@yuku-toolchain/linux-arm64@npm:0.30.2::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40yuku-toolchain%2Flinux-arm64%2F-%2Flinux-arm64-0.30.2.tgz"
   conditions: os=linux & cpu=arm64
   languageName: node
   linkType: hard
 
-"@yuku-toolchain/linux-x64@npm:0.30.1":
-  version: 0.30.1
-  resolution: "@yuku-toolchain/linux-x64@npm:0.30.1"
+"@yuku-toolchain/linux-x64@npm:0.30.2":
+  version: 0.30.2
+  resolution: "@yuku-toolchain/linux-x64@npm:0.30.2::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40yuku-toolchain%2Flinux-x64%2F-%2Flinux-x64-0.30.2.tgz"
   conditions: os=linux & cpu=x64
   languageName: node
   linkType: hard
 
-"@yuku-toolchain/win32-arm64@npm:0.30.1":
-  version: 0.30.1
-  resolution: "@yuku-toolchain/win32-arm64@npm:0.30.1"
+"@yuku-toolchain/win32-arm64@npm:0.30.2":
+  version: 0.30.2
+  resolution: "@yuku-toolchain/win32-arm64@npm:0.30.2::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40yuku-toolchain%2Fwin32-arm64%2F-%2Fwin32-arm64-0.30.2.tgz"
   conditions: os=win32 & cpu=arm64
   languageName: node
   linkType: hard
 
-"@yuku-toolchain/win32-x64@npm:0.30.1":
-  version: 0.30.1
-  resolution: "@yuku-toolchain/win32-x64@npm:0.30.1"
+"@yuku-toolchain/win32-x64@npm:0.30.2":
+  version: 0.30.2
+  resolution: "@yuku-toolchain/win32-x64@npm:0.30.2::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2F%40yuku-toolchain%2Fwin32-x64%2F-%2Fwin32-x64-0.30.2.tgz"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
@@ -2733,29 +2733,29 @@ __metadata:
   languageName: node
   linkType: hard
 
-"oxfmt@npm:=0.83.0":
-  version: 0.83.0
-  resolution: "oxfmt@npm:0.83.0"
+"oxfmt@npm:=0.84.0":
+  version: 0.84.0
+  resolution: "oxfmt@npm:0.84.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2Foxfmt%2F-%2Foxfmt-0.84.0.tgz"
   dependencies:
-    "@oxfmt/binding-android-arm-eabi": "npm:0.83.0"
-    "@oxfmt/binding-android-arm64": "npm:0.83.0"
-    "@oxfmt/binding-darwin-arm64": "npm:0.83.0"
-    "@oxfmt/binding-darwin-x64": "npm:0.83.0"
-    "@oxfmt/binding-freebsd-x64": "npm:0.83.0"
-    "@oxfmt/binding-linux-arm-gnueabihf": "npm:0.83.0"
-    "@oxfmt/binding-linux-arm-musleabihf": "npm:0.83.0"
-    "@oxfmt/binding-linux-arm64-gnu": "npm:0.83.0"
-    "@oxfmt/binding-linux-arm64-musl": "npm:0.83.0"
-    "@oxfmt/binding-linux-ppc64-gnu": "npm:0.83.0"
-    "@oxfmt/binding-linux-riscv64-gnu": "npm:0.83.0"
-    "@oxfmt/binding-linux-riscv64-musl": "npm:0.83.0"
-    "@oxfmt/binding-linux-s390x-gnu": "npm:0.83.0"
-    "@oxfmt/binding-linux-x64-gnu": "npm:0.83.0"
-    "@oxfmt/binding-linux-x64-musl": "npm:0.83.0"
-    "@oxfmt/binding-openharmony-arm64": "npm:0.83.0"
-    "@oxfmt/binding-win32-arm64-msvc": "npm:0.83.0"
-    "@oxfmt/binding-win32-ia32-msvc": "npm:0.83.0"
-    "@oxfmt/binding-win32-x64-msvc": "npm:0.83.0"
+    "@oxfmt/binding-android-arm-eabi": "npm:0.84.0"
+    "@oxfmt/binding-android-arm64": "npm:0.84.0"
+    "@oxfmt/binding-darwin-arm64": "npm:0.84.0"
+    "@oxfmt/binding-darwin-x64": "npm:0.84.0"
+    "@oxfmt/binding-freebsd-x64": "npm:0.84.0"
+    "@oxfmt/binding-linux-arm-gnueabihf": "npm:0.84.0"
+    "@oxfmt/binding-linux-arm-musleabihf": "npm:0.84.0"
+    "@oxfmt/binding-linux-arm64-gnu": "npm:0.84.0"
+    "@oxfmt/binding-linux-arm64-musl": "npm:0.84.0"
+    "@oxfmt/binding-linux-ppc64-gnu": "npm:0.84.0"
+    "@oxfmt/binding-linux-riscv64-gnu": "npm:0.84.0"
+    "@oxfmt/binding-linux-riscv64-musl": "npm:0.84.0"
+    "@oxfmt/binding-linux-s390x-gnu": "npm:0.84.0"
+    "@oxfmt/binding-linux-x64-gnu": "npm:0.84.0"
+    "@oxfmt/binding-linux-x64-musl": "npm:0.84.0"
+    "@oxfmt/binding-openharmony-arm64": "npm:0.84.0"
+    "@oxfmt/binding-win32-arm64-msvc": "npm:0.84.0"
+    "@oxfmt/binding-win32-ia32-msvc": "npm:0.84.0"
+    "@oxfmt/binding-win32-x64-msvc": "npm:0.84.0"
     tinypool: "npm:2.2.0"
   peerDependencies:
     "@astrojs/compiler-rs": ^0.5.0 || ^0.6.0
@@ -2809,33 +2809,33 @@ __metadata:
       optional: true
   bin:
     oxfmt: bin/oxfmt
-  checksum: 10/02a2a454ceb55b32ae112ff73274f927d943443588195594266ae2e7fee1d052c5af1f6eddca0e119465d92c27063a363736f8c9719b9551c2ba64c4add51b9b
+  checksum: 10/83786664a5012db6fd214d485c21194f944e3a4b14af70949e2e5f3b779c10f8afc2de251db448beddc4133553b905fafac1507509b7588422ba3704ca96d2ba
   languageName: node
   linkType: hard
 
-"oxlint@npm:=1.98.0":
-  version: 1.98.0
-  resolution: "oxlint@npm:1.98.0"
+"oxlint@npm:=1.99.0":
+  version: 1.99.0
+  resolution: "oxlint@npm:1.99.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2Foxlint%2F-%2Foxlint-1.99.0.tgz"
   dependencies:
-    "@oxlint/binding-android-arm-eabi": "npm:1.98.0"
-    "@oxlint/binding-android-arm64": "npm:1.98.0"
-    "@oxlint/binding-darwin-arm64": "npm:1.98.0"
-    "@oxlint/binding-darwin-x64": "npm:1.98.0"
-    "@oxlint/binding-freebsd-x64": "npm:1.98.0"
-    "@oxlint/binding-linux-arm-gnueabihf": "npm:1.98.0"
-    "@oxlint/binding-linux-arm-musleabihf": "npm:1.98.0"
-    "@oxlint/binding-linux-arm64-gnu": "npm:1.98.0"
-    "@oxlint/binding-linux-arm64-musl": "npm:1.98.0"
-    "@oxlint/binding-linux-ppc64-gnu": "npm:1.98.0"
-    "@oxlint/binding-linux-riscv64-gnu": "npm:1.98.0"
-    "@oxlint/binding-linux-riscv64-musl": "npm:1.98.0"
-    "@oxlint/binding-linux-s390x-gnu": "npm:1.98.0"
-    "@oxlint/binding-linux-x64-gnu": "npm:1.98.0"
-    "@oxlint/binding-linux-x64-musl": "npm:1.98.0"
-    "@oxlint/binding-openharmony-arm64": "npm:1.98.0"
-    "@oxlint/binding-win32-arm64-msvc": "npm:1.98.0"
-    "@oxlint/binding-win32-ia32-msvc": "npm:1.98.0"
-    "@oxlint/binding-win32-x64-msvc": "npm:1.98.0"
+    "@oxlint/binding-android-arm-eabi": "npm:1.99.0"
+    "@oxlint/binding-android-arm64": "npm:1.99.0"
+    "@oxlint/binding-darwin-arm64": "npm:1.99.0"
+    "@oxlint/binding-darwin-x64": "npm:1.99.0"
+    "@oxlint/binding-freebsd-x64": "npm:1.99.0"
+    "@oxlint/binding-linux-arm-gnueabihf": "npm:1.99.0"
+    "@oxlint/binding-linux-arm-musleabihf": "npm:1.99.0"
+    "@oxlint/binding-linux-arm64-gnu": "npm:1.99.0"
+    "@oxlint/binding-linux-arm64-musl": "npm:1.99.0"
+    "@oxlint/binding-linux-ppc64-gnu": "npm:1.99.0"
+    "@oxlint/binding-linux-riscv64-gnu": "npm:1.99.0"
+    "@oxlint/binding-linux-riscv64-musl": "npm:1.99.0"
+    "@oxlint/binding-linux-s390x-gnu": "npm:1.99.0"
+    "@oxlint/binding-linux-x64-gnu": "npm:1.99.0"
+    "@oxlint/binding-linux-x64-musl": "npm:1.99.0"
+    "@oxlint/binding-openharmony-arm64": "npm:1.99.0"
+    "@oxlint/binding-win32-arm64-msvc": "npm:1.99.0"
+    "@oxlint/binding-win32-ia32-msvc": "npm:1.99.0"
+    "@oxlint/binding-win32-x64-msvc": "npm:1.99.0"
   peerDependencies:
     oxlint-tsgolint: ">=7.0.2008"
     vite-plus: "*"
@@ -2885,7 +2885,7 @@ __metadata:
       optional: true
   bin:
     oxlint: bin/oxlint
-  checksum: 10/f82285cef116df87c12fee226becd282b60cc398afa38950dcae3ca4bc631a499198dd2573db2123aa83e25c94b01dd63eddee3087b2ccf9d199414f0dba5ed7
+  checksum: 10/5b4be59b42d8ce6adcc120ca4a0a3cc284268f45d9951bfc146d31fe89336c31e24fd5a188a5c00472d02d95d7ed8aa80dc0caf1eda809aacddb972a0ed7829f
   languageName: node
   linkType: hard
 
@@ -3391,18 +3391,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tsrs@npm:=7.1.0-rc.5":
-  version: 7.1.0-rc.5
-  resolution: "tsrs@npm:7.1.0-rc.5"
+"tsrs@npm:=7.1.0":
+  version: 7.1.0
+  resolution: "tsrs@npm:7.1.0::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2Ftsrs%2F-%2Ftsrs-7.1.0.tgz"
   dependencies:
-    "@tsrs/darwin-arm64": "npm:7.1.0-rc.5"
-    "@tsrs/darwin-x64": "npm:7.1.0-rc.5"
-    "@tsrs/linux-arm64-gnu": "npm:7.1.0-rc.5"
-    "@tsrs/linux-arm64-musl": "npm:7.1.0-rc.5"
-    "@tsrs/linux-x64-gnu": "npm:7.1.0-rc.5"
-    "@tsrs/linux-x64-musl": "npm:7.1.0-rc.5"
-    "@tsrs/win32-arm64": "npm:7.1.0-rc.5"
-    "@tsrs/win32-x64": "npm:7.1.0-rc.5"
+    "@tsrs/darwin-arm64": "npm:7.1.0"
+    "@tsrs/darwin-x64": "npm:7.1.0"
+    "@tsrs/linux-arm64-gnu": "npm:7.1.0"
+    "@tsrs/linux-arm64-musl": "npm:7.1.0"
+    "@tsrs/linux-x64-gnu": "npm:7.1.0"
+    "@tsrs/linux-x64-musl": "npm:7.1.0"
+    "@tsrs/win32-arm64": "npm:7.1.0"
+    "@tsrs/win32-x64": "npm:7.1.0"
   dependenciesMeta:
     "@tsrs/darwin-arm64":
       optional: true
@@ -3423,7 +3423,7 @@ __metadata:
   bin:
     tsrs: ./bin/tsrs
     tsrs-lint: ./bin/tsrs-lint
-  checksum: 10/4a7bd4b627c916af8597b6d8bff26420d8a89a98b7bf0ceb11a2700b1cd603193d2308ee5ee2c88721ab98825c5790c0306a795ff7f0e1dee5b7fb61d97c2002
+  checksum: 10/ca8aad35b69f2dc472cb7a5d18824f12d650cc1729ddb1791410b33f00653da0acc9732951fd92ed63a2d9b44b24b970e1b27646c44b5b5b337cc42c737c78ed
   languageName: node
   linkType: hard
 
@@ -3537,13 +3537,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vite-plus@npm:1.11.1":
-  version: 1.11.1
-  resolution: "vite-plus@npm:1.11.1"
+"vite-plus@npm:0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc":
+  version: 0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc
+  resolution: "vite-plus@npm:0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc::__archiveUrl=https%3A%2F%2Fregistry-bridge.viteplus.dev%2Ftarballs%2Fvite-plus%2F0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc%2F3e0e0a2ea45355353ec65d939dca68a891fa1830.tgz"
   dependencies:
     "@oxc-project/runtime": "npm:=0.163.0"
     "@oxc-project/types": "npm:=0.163.0"
-    "@oxlint/plugins": "npm:=1.98.0"
+    "@oxlint/plugins": "npm:=1.99.0"
     "@vitest/browser": "npm:5.1.2"
     "@vitest/browser-preview": "npm:5.1.2"
     "@vitest/mocker": "npm:5.1.2"
@@ -3551,18 +3551,18 @@ __metadata:
     "@vitest/snapshot": "npm:5.1.2"
     "@vitest/spy": "npm:5.1.2"
     "@vitest/utils": "npm:5.1.2"
-    "@voidzero-dev/vite-plus-darwin-arm64": "npm:1.11.1"
-    "@voidzero-dev/vite-plus-darwin-x64": "npm:1.11.1"
-    "@voidzero-dev/vite-plus-linux-arm64-gnu": "npm:1.11.1"
-    "@voidzero-dev/vite-plus-linux-arm64-musl": "npm:1.11.1"
-    "@voidzero-dev/vite-plus-linux-x64-gnu": "npm:1.11.1"
-    "@voidzero-dev/vite-plus-linux-x64-musl": "npm:1.11.1"
-    "@voidzero-dev/vite-plus-win32-arm64-msvc": "npm:1.11.1"
-    "@voidzero-dev/vite-plus-win32-x64-msvc": "npm:1.11.1"
-    oxfmt: "npm:=0.83.0"
-    oxlint: "npm:=1.98.0"
-    tsrs: "npm:=7.1.0-rc.5"
-    vite: "npm:@voidzero-dev/vite-plus-core@8.4.4001"
+    "@voidzero-dev/vite-plus-darwin-arm64": "npm:0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc"
+    "@voidzero-dev/vite-plus-darwin-x64": "npm:0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc"
+    "@voidzero-dev/vite-plus-linux-arm64-gnu": "npm:0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc"
+    "@voidzero-dev/vite-plus-linux-arm64-musl": "npm:0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc"
+    "@voidzero-dev/vite-plus-linux-x64-gnu": "npm:0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc"
+    "@voidzero-dev/vite-plus-linux-x64-musl": "npm:0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc"
+    "@voidzero-dev/vite-plus-win32-arm64-msvc": "npm:0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc"
+    "@voidzero-dev/vite-plus-win32-x64-msvc": "npm:0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc"
+    oxfmt: "npm:=0.84.0"
+    oxlint: "npm:=1.99.0"
+    tsrs: "npm:=7.1.0"
+    vite: "npm:@voidzero-dev/vite-plus-core@0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc"
     vitest: "npm:5.1.2"
   peerDependencies:
     "@vitest/browser-playwright": 5.1.2
@@ -3596,29 +3596,29 @@ __metadata:
     vp: ./bin/vp
     vpr: ./bin/vpr
     vpx: ./bin/vpx
-  checksum: 10/3380039ccc1a14a28dd44c3f128447199ae6b63e4416026c9e91ab2566134da6ab897e95338b6107ce4209d582d9c5f0e94d1d44ed79620968dfa517aeeeb679
+  checksum: 10/36e93965d4f22bb3d314d97a05e97eeef41168a9e393d89cb204c4da1422a7b80b61bf64c6e33244a8793490b653b890d87aa59c9f9ba5437d3781bac1e7bdb6
   languageName: node
   linkType: hard
 
-"vite@npm:@voidzero-dev/vite-plus-core@8.4.4001":
-  version: 8.4.4001
-  resolution: "@voidzero-dev/vite-plus-core@npm:8.4.4001"
+"vite@npm:@voidzero-dev/vite-plus-core@0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc":
+  version: 0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc
+  resolution: "@voidzero-dev/vite-plus-core@npm:0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc::__archiveUrl=https%3A%2F%2Fregistry-bridge.viteplus.dev%2Ftarballs%2F%40voidzero-dev%2Fvite-plus-core%2F0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc%2Ffd11140ff479c1a3949b85ea2e24b21f80849ae1.tgz"
   dependencies:
     "@oxc-project/types": "npm:=0.163.0"
-    "@voidzero-dev/vite-plus-darwin-arm64": "npm:1.11.1"
-    "@voidzero-dev/vite-plus-darwin-x64": "npm:1.11.1"
-    "@voidzero-dev/vite-plus-linux-arm64-gnu": "npm:1.11.1"
-    "@voidzero-dev/vite-plus-linux-arm64-musl": "npm:1.11.1"
-    "@voidzero-dev/vite-plus-linux-x64-gnu": "npm:1.11.1"
-    "@voidzero-dev/vite-plus-linux-x64-musl": "npm:1.11.1"
-    "@voidzero-dev/vite-plus-win32-arm64-msvc": "npm:1.11.1"
-    "@voidzero-dev/vite-plus-win32-x64-msvc": "npm:1.11.1"
+    "@voidzero-dev/vite-plus-darwin-arm64": "npm:0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc"
+    "@voidzero-dev/vite-plus-darwin-x64": "npm:0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc"
+    "@voidzero-dev/vite-plus-linux-arm64-gnu": "npm:0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc"
+    "@voidzero-dev/vite-plus-linux-arm64-musl": "npm:0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc"
+    "@voidzero-dev/vite-plus-linux-x64-gnu": "npm:0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc"
+    "@voidzero-dev/vite-plus-linux-x64-musl": "npm:0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc"
+    "@voidzero-dev/vite-plus-win32-arm64-msvc": "npm:0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc"
+    "@voidzero-dev/vite-plus-win32-x64-msvc": "npm:0.0.0-commit.da89641e9ac324e98b1173496235b343632059cc"
     fsevents: "npm:~2.3.3"
     lightningcss: "npm:^1.33.0"
     napi-windows-process-start-time: "npm:^0.1.0"
     postcss: "npm:^8.5.35"
-    tsrs: "npm:=7.1.0-rc.5"
-    yuku: "npm:0.30.1"
+    tsrs: "npm:=7.1.0"
+    yuku: "npm:0.30.2"
   peerDependencies:
     "@arethetypeswrong/core": ^0.18.1
     "@types/node": ^20.19.0 || >=22.12.0
@@ -3635,7 +3635,7 @@ __metadata:
     sugarss: ^5.0.0
     terser: ^5.16.0
     tsx: ^4.8.1
-    typescript: ^5.0.0 || ^6.0.0 || ^7.0.0 || ~7.1.0-0 || ~7.1.1-0
+    typescript: ^5.0.0 || ^6.0.0 || ^7.0.0
     unplugin-unused: ">=0.5.0"
     unrun: "*"
     vue-tsc: ^3.2.0
@@ -3702,7 +3702,7 @@ __metadata:
       optional: true
     yaml:
       optional: true
-  checksum: 10/93a3bced100a60b5c31e00adc578e761c2fad61e61a9582ded16e36f059293aa30e3cacc82317e4c1574cb654f3bf21fd6422b80d42ebe4807d37e5030fc5b58
+  checksum: 10/0eb998fada809b5a91129a6d4bacdfe3e025c893f93be492ea16a013b3bb509aaff363d9b7ad1cfbccbcbf58512b1b6ac6bb52ef067ed6804c5dc763fe06a31d
   languageName: node
   linkType: hard
 
@@ -3922,18 +3922,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"yuku@npm:0.30.1":
-  version: 0.30.1
-  resolution: "yuku@npm:0.30.1"
+"yuku@npm:0.30.2":
+  version: 0.30.2
+  resolution: "yuku@npm:0.30.2::__archiveUrl=https%3A%2F%2Fregistry.npmjs.org%2Fyuku%2F-%2Fyuku-0.30.2.tgz"
   dependencies:
-    "@yuku-toolchain/darwin-arm64": "npm:0.30.1"
-    "@yuku-toolchain/darwin-x64": "npm:0.30.1"
-    "@yuku-toolchain/linux-arm64": "npm:0.30.1"
-    "@yuku-toolchain/linux-x64": "npm:0.30.1"
-    "@yuku-toolchain/win32-arm64": "npm:0.30.1"
-    "@yuku-toolchain/win32-x64": "npm:0.30.1"
+    "@yuku-toolchain/darwin-arm64": "npm:0.30.2"
+    "@yuku-toolchain/darwin-x64": "npm:0.30.2"
+    "@yuku-toolchain/linux-arm64": "npm:0.30.2"
+    "@yuku-toolchain/linux-x64": "npm:0.30.2"
+    "@yuku-toolchain/win32-arm64": "npm:0.30.2"
+    "@yuku-toolchain/win32-x64": "npm:0.30.2"
   peerDependencies:
-    "@yuku-toolchain/wasm": 0.30.1
+    "@yuku-toolchain/wasm": 0.30.2
   dependenciesMeta:
     "@yuku-toolchain/darwin-arm64":
       optional: true
@@ -3950,7 +3950,7 @@ __metadata:
   peerDependenciesMeta:
     "@yuku-toolchain/wasm":
       optional: true
-  checksum: 10/8b813b24c161b44fc298aa32e06a1fe1d4e8690ab89202eca02b788874a8ce9ca244a19b793a860f24801e68a6d7a9f579f5843bc4e79a973ac8da1ba6bce109
+  checksum: 10/a4149d787d05fdfed1ea59ca7a02e2a530e36ca453dc6f9217fcbd484c3475bbeb0305af53001e254d2f07fef31505a255cc07d3e13afc3b1f25b2189b0297e1
   languageName: node
   linkType: hard
 
